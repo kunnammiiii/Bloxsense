@@ -1,5 +1,3 @@
-```lua
--- Celestial Client Lua Script for Roblox (Max Improved)
 local Celestial = {}
 Celestial.Version = "1.0"
 Celestial.Modules = {}
